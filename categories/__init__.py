@@ -1,0 +1,1 @@
+from .categories_tab import CategoriesTabMixin

@@ -1,0 +1,7 @@
+{
+    "question_language_id": 1,
+    "answer_language_ids": [
+        2
+    ],
+    "prefer_pronunciation": true
+}
